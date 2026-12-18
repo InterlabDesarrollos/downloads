@@ -1,57 +1,57 @@
 {
   "product": "interlab-print",
-  "current_version": "1.4.2",
+  "current_version": "1.4.3",
   "minimum_version": "1.0.0",
   "release_date": "2026-12-18",
-  "release_tag": "interlab-print-v1.4.2",
-  "download_base_url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2",
+  "release_tag": "interlab-print-v1.4.3",
+  "download_base_url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3",
   "platforms": {
     "windows-amd64": {
-      "file": "InterlabPrint-1.4.2-windows-amd64.zip",
-      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-windows-amd64.zip",
-      "checksum": "sha256:a44802f3cdf51fbd0ab7364c543f8684e22288ab42ddd8ba6dc60e9bb81eaf36",
-      "size": 39244049,
+      "file": "InterlabPrint-1.4.3-windows-amd64.zip",
+      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-windows-amd64.zip",
+      "checksum": "sha256:ca5186f08f42f2bde06457f91020476f2a1bd5817077e9d26f8e55b229e65257",
+      "size": 39244240,
       "installer": {
-        "file": "InterlabPrint-1.4.2-windows-amd64.msi",
-        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-windows-amd64.msi",
-        "checksum": "sha256:f41b52e1da668adebd0bdd6c9cd8289127dd27231ff870c59a15477365991911",
-        "size": 127217664
+        "file": "InterlabPrint-1.4.3-windows-amd64.msi",
+        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-windows-amd64.msi",
+        "checksum": "sha256:822c337aa5e07f82c69c141130c15a6be2831d7214d9c62bdc8ea7aa6ed1024d",
+        "size": 127221760
       }
     },
     "linux-amd64": {
-      "file": "InterlabPrint-1.4.2-linux-amd64.tar.gz",
-      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-linux-amd64.tar.gz",
-      "checksum": "sha256:50461bb0f9fb1baf4195db4c4350500135576ecf6fdd6706a8362bee872ec00f",
-      "size": 19186776,
+      "file": "InterlabPrint-1.4.3-linux-amd64.tar.gz",
+      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-linux-amd64.tar.gz",
+      "checksum": "sha256:10b0498ad7ed189bd70d293f1018a99431d19fa4005c5f8a56cc85235154965e",
+      "size": 19186654,
       "installer": {
-        "file": "InterlabPrint-1.4.2-linux-amd64.deb",
-        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-linux-amd64.deb",
-        "checksum": "sha256:bfe433ac6f62fe19d20d51daf59bd06cc43195cabb87a2b0dcf8b7b1204c81bc",
-        "size": 17159272
+        "file": "InterlabPrint-1.4.3-linux-amd64.deb",
+        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-linux-amd64.deb",
+        "checksum": "sha256:885ff58ede2087a5ecaac70a43a57bbaec54f2f280716cf751b425ea5a1abc8e",
+        "size": 17159254
       }
     },
     "darwin-amd64": {
-      "file": "InterlabPrint-1.4.2-darwin-amd64.tar.gz",
-      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-darwin-amd64.tar.gz",
-      "checksum": "sha256:df5d483f85257e4ecdf277a8866450c0d505064faf06d4e5b1414b18951698a2",
-      "size": 18848216,
+      "file": "InterlabPrint-1.4.3-darwin-amd64.tar.gz",
+      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-darwin-amd64.tar.gz",
+      "checksum": "sha256:5203d98c01b9c82ac9a9546d3048f3bc7b0fb716ed0a26052e142cfd31d3cb5c",
+      "size": 18848285,
       "installer": {
-        "file": "InterlabPrint-1.4.2-darwin-amd64.pkg",
-        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-darwin-amd64.pkg",
-        "checksum": "sha256:9d1fdb9fc26363c254fbccdff069a1bd9b5468de3700bf27f52cd88ad2827bdb",
-        "size": 18851154
+        "file": "InterlabPrint-1.4.3-darwin-amd64.pkg",
+        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-darwin-amd64.pkg",
+        "checksum": "sha256:b0b4dc233c35ee6202487438df2d2adf906cc68d7562726471c4abe9a218bb41",
+        "size": 18851242
       }
     },
     "darwin-arm64": {
-      "file": "InterlabPrint-1.4.2-darwin-arm64.tar.gz",
-      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-darwin-arm64.tar.gz",
-      "checksum": "sha256:8d5839d5c3bff7e18483a4b6a309596ad8c0cd08ab02bff6ba3c8ad481b7281a",
-      "size": 17863003,
+      "file": "InterlabPrint-1.4.3-darwin-arm64.tar.gz",
+      "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-darwin-arm64.tar.gz",
+      "checksum": "sha256:0ab9298876f0e32802843b0dff3bf617aed863390582b6c758ec5fcaac7a1e40",
+      "size": 17863042,
       "installer": {
-        "file": "InterlabPrint-1.4.2-darwin-arm64.pkg",
-        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.2/InterlabPrint-1.4.2-darwin-arm64.pkg",
-        "checksum": "sha256:309c127d4b50bcab3cc92a5e337f0df8cbb79e14af021a2b7404308dddb1297d",
-        "size": 17866097
+        "file": "InterlabPrint-1.4.3-darwin-arm64.pkg",
+        "url": "https://github.com/InterlabDesarrollos/downloads/releases/download/interlab-print-v1.4.3/InterlabPrint-1.4.3-darwin-arm64.pkg",
+        "checksum": "sha256:3cf0b029bbedfc5e384f1ef00de30b30b0ffc0f20b6721df942acc0778d990bf",
+        "size": 17866128
       }
     }
   }
